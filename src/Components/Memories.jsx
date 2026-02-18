@@ -2,16 +2,16 @@ import { useEffect, useRef, useState } from "react";
 import { motion, useAnimation } from "framer-motion";
 import ImageCard from "./ImageCard";
 
-import img1 from "../assets/photos/photo1.jpg";
-import img2 from "../assets/photos/photo2.jpg";
-import img3 from "../assets/photos/photo3.jpg";
-import img4 from "../assets/photos/photo4.jpg";
-import img5 from "../assets/photos/photo5.jpg";
-import img6 from "../assets/photos/photo6.jpg";
-import img7 from "../assets/photos/photo7.jpg";
-import img8 from "../assets/photos/photo8.jpg";
-import img9 from "../assets/photos/photo9.jpg";
-import img10 from "../assets/photos/photo10.jpg";
+import img1 from "../assets/Photos/photo1.jpg";
+import img2 from "../assets/Photos/photo2.jpg";
+import img3 from "../assets/Photos/photo3.jpg";
+import img4 from "../assets/Photos/photo4.jpg";
+import img5 from "../assets/Photos/photo5.jpg";
+import img6 from "../assets/Photos/photo6.jpg";
+import img7 from "../assets/Photos/photo7.jpg";
+import img8 from "../assets/Photos/photo8.jpg";
+import img9 from "../assets/Photos/photo9.jpg";
+import img10 from "../assets/Photos/photo10.jpg";
 
 import heartBg from "../assets/Photos/download.jpg";
 
